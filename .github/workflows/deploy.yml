@@ -1,7 +1,7 @@
 # Builds the site from this branch and deploys it to GitHub Pages (Settings → Pages → Source: GitHub Actions).
-# The writing list comes from zenn-content's docs/publications.json, fetched at build time, so the site rebuilds when:
+# The writing list comes from the writing repo's docs/publications.json, fetched at build time, so the site rebuilds when:
 #   - this branch is pushed
-#   - zenn-content sends a `publications` repository_dispatch after its index changes (needs a token there)
+#   - the writing repo sends a `publications` repository_dispatch after its index changes (needs a token there)
 #   - every morning at 09:17 JST, after the 07:00 / 09:00 scheduled posts go live (the build lists only pieces
 #     whose published_at has passed, so a scheduled post appears on its day without anyone pushing)
 #   - by hand from the Actions tab

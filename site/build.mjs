@@ -25,7 +25,7 @@ const content = {
   en: JSON.parse(readFileSync(join(root, 'content/site.en.json'), 'utf8')),
   ja: JSON.parse(readFileSync(join(root, 'content/site.ja.json'), 'utf8')),
 };
-// Articles and essays, from zenn-content's docs/publications.json (copied in by `npm run sync`).
+// Articles and essays, from the writing repo's docs/publications.json (copied in by `npm run sync`).
 // Scheduled items (published_at in the future, JST) stay hidden until their time.
 const publications = JSON.parse(readFileSync(join(root, 'content/publications.json'), 'utf8'));
 const NOW_JST = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 16).replace('T', ' ');
@@ -329,7 +329,6 @@ function personLd(c) {
         'https://scholar.google.com/citations?user=56_p8vEAAAAJ',
         'https://openalex.org/A5130593171',
         'https://huggingface.co/Shimo4228',
-        'https://zenn.dev/shimo4228',
         'https://dev.to/shimo4228',
         'https://note.com/shimo4228',
         'https://shimo4228.substack.com',
@@ -389,7 +388,12 @@ ${footer(c)}`;
 // The writing list: one year per row of the rail, each piece a link that leaves (date, title, platform).
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const shortDate = (d, lang) => (lang === 'ja' ? `${+d.slice(5, 7)}月${+d.slice(8, 10)}日` : `${MONTHS[+d.slice(5, 7) - 1]} ${+d.slice(8, 10)}`);
-const where = (e, lang) => (e.platform === 'note' && e.url.includes('/sakamaki4228/') ? (lang === 'ja' ? 'note（Sakamaki 名義）' : 'note (as Sakamaki)') : e.platform);
+// The Japanese technical articles are labelled by what they are, not by where they are hosted; each still links out.
+const where = (e, lang) => {
+  if (e.platform === 'note' && e.url.includes('/sakamaki4228/')) return lang === 'ja' ? 'note（Sakamaki 名義）' : 'note (as Sakamaki)';
+  if (e.platform === 'Zenn') return lang === 'ja' ? '技術記事' : 'article';
+  return e.platform;
+};
 
 // Feed titles are the author's words as published; only apostrophes and quotes are set typographically, as on the
 // rest of the site. A quote at the start or after a space or opening bracket opens; any other closes.

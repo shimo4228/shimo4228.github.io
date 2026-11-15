@@ -1,5 +1,5 @@
-// Copies zenn-content's publication feed into content/publications.json, the one file the writing page is built from.
-// zenn-content regenerates docs/publications.json with its index (`npm run generate:index`), so the feed on its
+// Copies the writing repo's publication feed into content/publications.json, the one file the writing page is built from.
+// The writing repo regenerates docs/publications.json with its index (`npm run generate:index`), so the feed on its
 // main branch is the published list. FEED_REF (a commit sha sent with the dispatch) skips the raw CDN's cache.
 // Locally a failed fetch keeps the committed copy; in CI it fails the run, so the last good deploy stays live
 // instead of a stale or broken list replacing it. The shrink guard compares with the committed copy, so unpublishing
@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 
 const ref = process.env.FEED_REF || 'main';
 if (!/^([0-9a-f]{40}|main)$/.test(ref)) throw new Error(`FEED_REF is not a commit sha: ${ref}`);
-const FEED = `https://raw.githubusercontent.com/shimo4228/zenn-content/${ref}/docs/publications.json`;
+const FEED = `https://raw.githubusercontent.com/shimo4228/writing/${ref}/docs/publications.json`;
 const file = join(dirname(fileURLToPath(import.meta.url)), '..', 'content/publications.json');
 const STAMP = /^\d{4}-\d\d-\d\d \d\d:\d\d$/;
 

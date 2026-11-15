@@ -63,11 +63,6 @@
         "label": "日本語で",
         "items": [
           {
-            "name": "Zenn",
-            "what": "技術記事",
-            "href": "https://zenn.dev/shimo4228"
-          },
-          {
             "name": "note",
             "what": "エッセイ",
             "href": "https://note.com/shimo4228"
@@ -170,7 +165,7 @@
               "href": "https://doi.org/10.5281/zenodo.19212118"
             },
             {
-              "label": "Zenn の記事",
+              "label": "日本語の記事",
               "href": "https://zenn.dev/shimo4228/articles/agent-essence-is-memory"
             }
           ]
@@ -197,7 +192,7 @@
               "href": "https://github.com/shimo4228/harness-scope"
             },
             {
-              "label": "Zenn の記事",
+              "label": "日本語の記事",
               "href": "https://zenn.dev/shimo4228/articles/harness-scope-writing-harness"
             }
           ]
@@ -223,7 +218,7 @@
               "href": "https://github.com/shimo4228/jev-skill-router"
             },
             {
-              "label": "Zenn の記事",
+              "label": "日本語の記事",
               "href": "https://zenn.dev/shimo4228/articles/jev-retrofit-limits"
             }
           ]
@@ -399,10 +394,10 @@
   "writing": {
     "draft": true,
     "title": "書いたもの",
-    "intro": "Zenn の技術記事と note のエッセイを、新しい順に並べています。",
+    "intro": "技術記事と note のエッセイを、新しい順に並べています。",
     "other": "英語版の一覧",
     "full": "論文も含めた一覧（GitHub）",
-    "fullHref": "https://github.com/shimo4228/zenn-content/blob/main/docs/PUBLICATIONS.md",
+    "fullHref": "https://github.com/shimo4228/writing/blob/main/docs/PUBLICATIONS.md",
     "feedTitle": "Tatsuya Shimomoto が書いたもの"
   }
 }

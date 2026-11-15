@@ -76,12 +76,6 @@
         "label": "In Japanese",
         "items": [
           {
-            "name": "Zenn",
-            "what": "build notes",
-            "href": "https://zenn.dev/shimo4228",
-            "hreflang": "ja"
-          },
-          {
             "name": "note",
             "what": "essays",
             "href": "https://note.com/shimo4228",
@@ -403,10 +397,10 @@
   "writing": {
     "draft": true,
     "title": "Writing",
-    "intro": "Articles on Dev.to and essays on Substack, newest first. The Japanese originals, on Zenn and note, are on the Japanese page.",
+    "intro": "Articles on Dev.to and essays on Substack, newest first. The Japanese originals are on the Japanese page.",
     "other": "The Japanese originals",
     "full": "The full index, with papers, on GitHub",
-    "fullHref": "https://github.com/shimo4228/zenn-content/blob/main/docs/PUBLICATIONS.md",
+    "fullHref": "https://github.com/shimo4228/writing/blob/main/docs/PUBLICATIONS.md",
     "feedTitle": "Writing by Tatsuya Shimomoto"
   }
 }

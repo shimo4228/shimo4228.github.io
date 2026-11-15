@@ -100,7 +100,7 @@ the works under it are the gloss. Phrases in the sentence link to the part of th
 - `entrances`: the writing platforms, grouped by language, in a definition list (2 columns above 30rem), at the head
   of the writing page. Code, records and X are in the footer of every page, marked rel="me" (竜也, 2026-10-18: the home
   page carries too much at once).
-- `writing`: every published article and essay from zenn-content's `docs/publications.json`, by year in the rail, one
+- `writing`: every published article and essay from the writing repo's `docs/publications.json`, by year in the rail, one
   row per piece (date, title, platform), newest first; only pieces whose `published_at` has passed. No count, no "latest".
 - `margin note`: from 80rem the page shifts left by half a note (11rem) and each work's links, or a piece's platform,
   step into the right margin. Space alone separates note from column.

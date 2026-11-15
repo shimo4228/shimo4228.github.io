@@ -15,6 +15,6 @@ npm run eval    # checks on the built pages
 npm run units   # frozen detail units; EVAL_CHANNEL=chrome or EVAL_ENGINE=webkit on macOS
 ```
 
-Publishing: push to `source`. The workflow also rebuilds every morning at 09:17 JST and when zenn-content sends a
+Publishing: push to `source`. The workflow also rebuilds every morning at 09:17 JST and when the writing repo sends a
 `publications` dispatch, so a newly published piece appears on the writing page without a push. The old `main`
 branch of hand-copied builds was removed; its last build is the tag `archive/main-2026-10-20`.
