@@ -146,6 +146,25 @@
   },
   "sections": [
     {
+      "id": "now",
+      "heading": "メインプロジェクト",
+      "headingDraft": true,
+      "works": [
+        {
+          "id": "unwritten-textbook",
+          "name": "unwritten-textbook",
+          "line": "教科書の無い分野に、自分ひとりのための講座が毎朝届きます。読んで終わりにしません。学んだ概念は、身につくまで問題になって戻ってきます。",
+          "lineSource": "unwritten-textbook README.ja.md opening, verbatim",
+          "links": [
+            {
+              "label": "リポジトリ",
+              "href": "https://github.com/shimo4228/unwritten-textbook"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "tools",
       "quote": "AI エージェントを作る",
       "intro": "自作のエージェントと、エージェントたちが働くハーネスから切り出した Claude Code 向けの道具です。",
