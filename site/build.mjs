@@ -201,7 +201,6 @@ function head(c, page, { title, description, path, jsonLd }) {
 <meta property="og:locale" content="${ogLocale[lang]}">
 <meta property="og:locale:alternate" content="${ogLocale[other(lang)]}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:site" content="@shimo4228">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -332,7 +331,6 @@ function personLd(c) {
         'https://dev.to/shimo4228',
         'https://note.com/shimo4228',
         'https://shimo4228.substack.com',
-        'https://x.com/shimo4228',
         'https://note.com/sakamaki4228',
         'https://x.com/sakamakiuzutaro',
         HUB,
