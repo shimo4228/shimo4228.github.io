@@ -42,4 +42,3 @@ The site is an entrance to the author's platforms, not a second copy of them.
   is a draft. Attention, Not Self then appears twice on the page.
 - Japanese wording beyond the one-liner.
 - `note.com/sakamaki4228`: list it or not.
-- Bluesky: add when the profile URL is given.
