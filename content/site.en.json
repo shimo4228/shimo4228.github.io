@@ -149,6 +149,25 @@
   },
   "sections": [
     {
+      "id": "main",
+      "heading": "Main project",
+      "headingDraft": true,
+      "works": [
+        {
+          "id": "unwritten-textbook",
+          "name": "unwritten-textbook",
+          "line": "A course written for you alone arrives every morning, in a field that has no textbook. It does not end when you finish reading. Each concept comes back as a question until it sticks.",
+          "lineSource": "unwritten-textbook README.md opening, verbatim",
+          "links": [
+            {
+              "label": "Repository",
+              "href": "https://github.com/shimo4228/unwritten-textbook"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "tools",
       "quote": "Building AI agents",
       "intro": "An agent of my own, then tools for Claude Code from the harness my agents work in.",

@@ -300,7 +300,7 @@ function work(w, c) {
 
 function section(s, c) {
   return `<section class="gloss" id="${s.id}" aria-labelledby="${s.id}-h">
-  <h2 id="${s.id}-h" class="section-title">${[].concat(s.quote).map((q) => `<q>${txt(q, c.lang)}</q>`).join('')}</h2>
+  <h2 id="${s.id}-h" class="section-title">${s.heading ? txt(s.heading, c.lang) : [].concat(s.quote).map((q) => `<q>${txt(q, c.lang)}</q>`).join('')}</h2>
   ${s.intro ? `<p class="section-intro">${prose(s.intro, c.lang)}</p>\n  ` : ''}<ul role="list" class="works stack">
     ${s.works.map((w) => work(w, c)).join('\n    ')}
   </ul>
